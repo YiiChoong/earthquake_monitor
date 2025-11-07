@@ -85,7 +85,7 @@ x-airflow-common:
       condition: service_healthy
   networks:
     - default
-    - project_net
+    - project-net
 
 services:
   postgres:
@@ -345,5 +345,5 @@ volumes:
   postgres-db-volume:
 
 networks:
-  project_net:
+  project-net:
     external: true
